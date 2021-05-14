@@ -1,1 +1,6 @@
-Pertinent Information Gathering
+# Introduction-
+
+   Over the years, technology has revolutionized our world and daily lives. Technology has created amazing tools and resources, putting useful information at our fingertips. ... With all of these revolutions, technology has also made our lives easier, faster, better, and more fun. So we would like to introduce you to one of the amazing inventions that is ` gesture-controlled robot `
+
+## What is gesture controlled robot?
+A Robot is an electro-mechanical system that is operated by a computer program. Robots can be autonomous or semi-autonomous. An autonomous robot is not controlled by humans and acts on its own decision by sensing its environment. A gesture-controlled robot is controlled by using hand in place of any other method like buttons or joystick. The gesture control technology is based on gesture recognition. Gesture recognition can be seen as a way for computers to begin to understand human body language. ... Gesture control devices recognize and interpret human body movements, allowing the user to interact with a computer system.
