@@ -8,7 +8,11 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 ## working principle-
 Gesture controlled robot works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements. That information is then transferred to an encoder which makes it ready for RF transmission.
 
+
 ## Application of Gesture controlled robot-
 * Wireless controlled robots are very useful in many applications like remote surveillance, military .
 * Hand gesture controlled robot can be used by physically challenged in wheelchairs.
 * Through the use of gesture recognition, remote control with the wave of a hand of various devices is possible.
+* Accelerometer based Gesture Control Robot. 
+* The applications of robotics mainly involve in automobiles, medical, construction, defense and also used as a fire fighting robot to help the people from the fire accident.
+
