@@ -2,10 +2,10 @@
 
 ## Team members-
 
-|SL NO | Name              | USN         |
-|------|-------------------|-------------|
-|1     |Chinmay.A.Javalagi |             |
-|2     |Medha.KM           |             |
-|3     |Harsha             |             |
-|4     |Sowmya             |             |
-|5     |Chandana           |             |
+|SL NO | Name                    | USN            |Roll No |
+|------|-------------------------|----------------|--------|
+|1     |Chinmay Avinash Javalagi |  01fe20bec200  | 1148   |
+|2     |Medha KM                 |  01fe20bec201  | 1149   |
+|3     |Harsha RH                |                | 1104   |
+|4     |Sowmya HJ                |                | 1132   |
+|5     |Chandana NG              |                | 1106   |
