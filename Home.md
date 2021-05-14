@@ -6,6 +6,6 @@
 |------|-------------------------|----------------|--------|
 |1     |Chinmay Avinash Javalagi |  01fe20bec200  | 1148   |
 |2     |Medha KM                 |  01fe20bec201  | 1149   |
-|3     |Harsha RH                |                | 1104   |
+|3     |Harsha RH                |  01fe20bcs128  | 1104   |
 |4     |Soumya HJ                | 01fe20bec097   | 1132   |
 |5     |Chandana NG              | 01fe20bcs130   | 1106   |
