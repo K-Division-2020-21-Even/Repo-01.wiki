@@ -1,7 +1,6 @@
 Welcome to the Repo-01 wiki!
 
-# Gesture 
+# Need statement-
 
-## Controlled 
+ ## Gesture Controlled Bot
 
-### Bot
