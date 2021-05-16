@@ -12,9 +12,9 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 
 
 
-|SL NO |Components or Parts |   Mechanism                   |  Links                |
-|------|--------------------|-------------------------------|-----------------------|                                               
-|  1   |Arduino             |They are able to read  Inputs  |https://bit.ly/2RdpIo4 |
+|SL NO|Components or Parts |   Mechanism                   |  Links                  |
+|-----|--------------------|-------------------------------|-------------------------|                                               
+|  1  |Arduino             |They are able to read  Inputs  |https://bit.ly/2RdpIo4   |
 |  2   |
 |  3   |
 |  4   |
