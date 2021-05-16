@@ -12,9 +12,12 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 
 
 
-|SL NO |Components or Parts used     |   Mechanism/working Principle used identified    |   Links               |                                                  |------|-----------------------------|--------------------------------------------------|-----------------------|
-|  1   |
-
+|SL NO |Components or Parts |   Mechanism                   |  Links                |
+|------|--------------------|-------------------------------|-----------------------|                                               
+|  1   |Arduino             |They are able to read  Inputs  |https://bit.ly/2RdpIo4 |
+|  2   |
+|  3   |
+|  4   |
 ## Application of Gesture controlled robot-
 * Wireless controlled robots are very useful in many applications like remote surveillance, military.
 * Hand gesture controlled robot can be used by physically challenged in wheelchairs.
