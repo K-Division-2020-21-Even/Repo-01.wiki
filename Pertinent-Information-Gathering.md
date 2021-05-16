@@ -7,8 +7,10 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 
 ![gesture control robot](https://www.google.com/search?q=gesture%20controlled%20robot&tbm=isch&tbs=rimg:CSdoMscXv4aHYfNloTJKcTj0&rlz=1C1RXQR_enIN944IN944&hl=en&sa=X&ved=0CBwQuIIBahcKEwj43Pbq8M3wAhUAAAAAHQAAAAAQBw&biw=1518&bih=794#imgrc=xwU9PW0bTAPaIM)
 
-## working principle-
-Gesture controlled robot works on the principle of an accelerometer that records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements. That information is then transferred to an encoder which makes it ready for RF transmission.
+
+
+
+
 
 
 ## Application of Gesture controlled robot-
