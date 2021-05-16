@@ -12,15 +12,17 @@ A Robot is an electro-mechanical system that is operated by a computer program. 
 
 
 
-|SL NO|Components or Parts | Mechanism or Working principle|  Links to buy           |
-|-----|--------------------|-------------------------------|-------------------------|                                               
+|SL NO|Components or Parts  | Mechanism or Working principle|  Links to buy  |
+|-----|---------------------|-------------------------------|----------------|                                               
 |  1  |Arduino             |Able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. |https://bit.ly/2RdpIo4   |
 |  2  |L298N Motor Driver|Acts as an interface between the motors and the control circuits.|https://bit.ly/2LTqEMh|
 |  3  |TT Gear Motor|Has the ability to deliver high torque at low speeds.| https://bit.ly/2XZFLZv|
 |  4  |Custom PCB|Used to mechanically support and electrically connect electronic components using conductive pathways, tracks or signal traces etched from copper sheets laminated onto a non-conductive substrate.| https://bit.ly/3576vHw|
-|  5  |
-
-
+|  5  |18650 li-ion battery|Energy is stored and released as lithium ions travel between these electrodes through the electrolyte.|https://bit.ly/3tVrLM6|
+|  6  | NRF24L01+ RF Module|Receiver that receives the signal produced by the transmitter| https://bit.ly/2YOEP7j|
+|  7  |ADXL335 Module|Accelerometer: When acceleration is experienced by this device, the dumped mass gets displaced till the spring can easily move the mass, with the same rate equal to the acceleration it sensed.| https://bit.ly/342akwB|
+|  8  |
+ 
 
 ## Application of Gesture controlled robot-
 * Wireless controlled robots are very useful in many applications like remote surveillance, military.
