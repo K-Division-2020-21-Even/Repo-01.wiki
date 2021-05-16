@@ -5,7 +5,7 @@
 ## What is gesture controlled robot?
 A Robot is an electro-mechanical system that is operated by a computer program. Robots can be autonomous or semi-autonomous. An autonomous robot is not controlled by humans and acts on its own decision by sensing its environment. A gesture-controlled robot is controlled by using hand in place of any other method like buttons or joystick. The gesture control technology is based on gesture recognition. Gesture recognition can be seen as a way for computers to begin to understand human body language. ... Gesture control devices recognize and interpret human body movements, allowing the user to interact with a computer system.
 
-![Gesture controlled Robot](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.simplilearn.com%2Fmachine-learning-vs-deep-learning-major-differences-you-need-to-know-article&psig=AOvVaw1qpuodoqLYih4e0s8BngDB&ust=1621243520996000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPCJt_bwzfACFQAAAAAdAAAAABAX)
+![gesture control robot](https://www.google.com/search?q=gesture%20controlled%20robot&tbm=isch&tbs=rimg:CSdoMscXv4aHYfNloTJKcTj0&rlz=1C1RXQR_enIN944IN944&hl=en&sa=X&ved=0CBwQuIIBahcKEwj43Pbq8M3wAhUAAAAAHQAAAAAQBw&biw=1518&bih=794#imgrc=xwU9PW0bTAPaIM)
 
 ## working principle-
 Gesture controlled robot works on the principle of an accelerometer that records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements. That information is then transferred to an encoder which makes it ready for RF transmission.
