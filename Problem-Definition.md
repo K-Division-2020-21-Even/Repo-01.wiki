@@ -6,15 +6,15 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 
 | SL NO |  Questions  |  Answers     |  Objective/Constraint/Function  |
 |-------|-------------|--------------|---------------------------------|
-|   1   |Why do you need the gesture-controlled bot? | As I'm a Pizza delivery boy, I need to be very cautious during this pandemic, I cannot go too near to the customer to deliver the pizza as it ensures the contactless delivery. | Objective |
+|   1   |Why do you need the gesture-controlled bot? | As I'm a pizza delivery boy, I need to be very cautious during this pandemic, I cannot go too near to the customer to deliver the pizza as it doesn't ensure contactless delivery. | Objective |
 |  2	|What must be the dimensions for the upper tray to hold the things?|	16'' x 16'' x 2''|	Constraint |
 |  3	|How much weight this bot should sustain?|	750 gm to 1 kg |	Constraint|
 |  4	|What should be the maximum cost for this bot?|	7500 Rs	| Constraint|
 |  5	|What must be the range of the bot?|	10 meters |	Constraint|
 |  6    |	What should be the battery backup? |	2 hours	| Constraint|
-|  7	|Do you need any extra add-on features to the existing bot?|	Display:- "Here's your order" and must contain all-in-one QR code for payment, also better if the bot says "Thank you"|	Function|
-|  8	|Should it be user friendly? |	Yes, ofcourse|	Objective|
+|  7	|Do you need any extra add-on features to the existing bot?|	Display:- "Here's your order" and must contain an all-in-one QR code for payment, also better if the bot says "Thank you"|	Function|
+|  8	|Should it be user-friendly? |	Yes, ofcourse|	Objective|
 |  9	|What should be the level of safety? |	Pizza should be delivered safely |	Objective |
-| 10	|What speed do you expect the bot should have? | To cover the distance within a minute or two is prefered |	Constraint |
+| 10	|What speed do you expect the bot should have? | To cover the distance within a minute or two is preferred |	Constraint |
 | 11	|What should be the dimensions of the bot? |	1.5 feet x 1.5 feet x 0.7 feet | Constraint |
 
