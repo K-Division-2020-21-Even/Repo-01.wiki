@@ -29,3 +29,14 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 | 03    |Pizza should be delivered safely .|
 ### _Problem definition 1.1_
 -->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely._
+
+### 1.2 Identifying client's Constraints
+| SL NO |        Constraints           |
+|-------|------------------------------|
+| 01    |Dimension of the upper tray to hold the things.|
+| 02    |Maximum weight that can be sustained by Bot.|
+| 03    |Maximum cost of the Bot.|
+| 04    |Range of the Bot. |
+| 05    |Battery backup .|
+| 06    |Speed of the bot .|
+| 07    |Dimension of the Bot .|
