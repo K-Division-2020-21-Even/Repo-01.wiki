@@ -38,8 +38,8 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 | 03    |Maximum cost of the Bot should not exceed Rs 7500.|
 | 04    |Range of the Bot must be 10 meters. |
 | 05    |Battery backup should be 2 hours. |
-| 06    |Speed of the bot is such that it should cover the required distance in a minute .|
+| 06    |Speed of the bot is such that it should cover the required distance in a minute or two.|
 | 07    |Dimension of the Bot should be 1.5 feet x 1.5 feet x 0.7 feet  .|
 ### _Problem definition 1.2_
--->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliever the pizza safely.
-  Bot should be able to sustain a weight of 750-1000 gm, cost of Bot should not exceed Rs 7500, should have the range of 10 meters, should be durable upto 2 hours , volume of the Bot should not exceed 1.575 cubic feets. 
+-->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely.
+  The bot should be able to sustain a weight of 750-1000 gm on a tray which should have the dimensions 16"x16"x16", cost of Bot should not exceed Rs 7500, should have the range of 10 meters, should be durable up to 2 hours, Speed of the bot should be such that it should cover the required distance in a minute or two, the volume of the Bot should not exceed 1.575 cubic feet._
