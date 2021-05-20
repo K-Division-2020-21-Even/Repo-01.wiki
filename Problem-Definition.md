@@ -1,6 +1,7 @@
 # Need Statement
 
 A Pizza delivery boy wants to be safe in this pandemic and ensure contactless delivery to the customer. Provide a solution for the delivery boy by designing a Gesture Controlled Bot that can carry the pizza box.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Question and answers
 
@@ -17,6 +18,7 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 |  9	|What should be the level of safety? |	Pizza should be delivered safely |	Objective |
 | 10	|What speed do you expect the bot should have? | To cover the distance within a minute or two is preferred |	Constraint |
 | 11	|What should be the dimensions of the bot? |	1.5 feet x 1.5 feet x 0.7 feet | Constraint |
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 1.1 Identifying Client's Objectives
 
@@ -27,3 +29,4 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 | 03    |Pizza should be delivered safely .|
 ### _Problem definition 1.1_
 -->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely._
+---------------------------------------------------------------------------------------------------------------------------------------------------------
