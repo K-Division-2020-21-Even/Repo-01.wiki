@@ -33,10 +33,10 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 ### 1.2 Identifying client's Constraints
 | SL NO |        Constraints           |
 |-------|------------------------------|
-| 01    |Dimension of the upper tray to hold the things.|
-| 02    |Maximum weight that can be sustained by Bot.|
-| 03    |Maximum cost of the Bot.|
-| 04    |Range of the Bot. |
-| 05    |Battery backup .|
-| 06    |Speed of the bot .|
-| 07    |Dimension of the Bot .|
+| 01    |Dimension of the upper tray should be 16"x16"x16" to hold the things.|
+| 02    |Maximum weight that can be sustained by Bot is 750-1000 gm .|
+| 03    |Maximum cost of the Bot should not exceed Rs 7500.|
+| 04    |Range of the Bot must be 10 meters. |
+| 05    |Battery backup should be 2 hours. |
+| 06    |Speed of the bot is such that it should cover the required distance in a minute .|
+| 07    |Dimension of the Bot should be 1.5 feet x 1.5 feet x 0.7 feet  .|
