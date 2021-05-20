@@ -18,10 +18,12 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 | 10	|What speed do you expect the bot should have? | To cover the distance within a minute or two is preferred |	Constraint |
 | 11	|What should be the dimensions of the bot? |	1.5 feet x 1.5 feet x 0.7 feet | Constraint |
 
-### Identifying Client's Objectives
+### 1.1 Identifying Client's Objectives
 
 | SL NO |        Objectives            |  
 |-------|------------------------------|
 | 01    |As I'm a pizza delivery boy, I need to be very cautious during this pandemic, I cannot go too near to the customer to deliver the pizza as it doesn't ensure contactless delivery.|
-| 02    |pizza  delivery bot is user-friendly.|
+| 02    |pizza delivery bot is user-friendly.|
 | 03    |Pizza should be delivered safely .|
+### _Problem definition 1.1_
+-->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely._
