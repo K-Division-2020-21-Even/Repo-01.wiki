@@ -47,11 +47,11 @@ A Pizza delivery boy wants to be safe in this pandemic and ensure contactless de
 ### 1.3 Indentifying client's functions
 | SL NO |        Functions              |
 |-------|-------------------------------|
-|  01   |The extra feature of the bot should be to display a sentence i.e. "your order " and must contain an all-in-one QR code for payment, also better if the bot says "Thank you".|
+|  01   |The extra feature of the bot should be to display a sentence i.e. "Here is your order" and should an all-in-one QR code for payment, also better if the bot says "Thank you".|
 
 ###  _Problem definition 1.3_
 
--->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely and after that, it says us your order is here. The bot should be able to sustain a weight of 750-1000 gm on a tray which should have the dimensions 16"x16"x16", cost of Bot should not exceed Rs 7500, should have the range of 10 meters, should be durable up to 2 hours, Speed of the bot should be such that it should cover the required distance in a minute or two, the volume of the Bot should not exceed 1.575 cubic feet and it must contain an all-in-one QR code for payment and lastly, it says thanking for you._
+-->_Design a Gesture Controlled Bot that ensures contactless delivery of the pizza, which is user-friendly and that should deliver the pizza safely. The bot should be able to sustain a weight of 750-1000 gm on a tray which should have the dimensions 16"x16"x16", cost of Bot should not exceed Rs 7500, should have the range of 10 meters, should be durable up to 2 hours, Speed of the bot should be such that it should cover the required distance in a minute or two, the volume of the Bot should not exceed 1.575 cubic feet. Before the customer receives the order, the bot must display "Here's your order" and it must contain an all-in-one QR code for payment, and at last, it must say "Thank you"._
 
 
 
